@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "cypress": "^15.8.2",
+    "cypress-wait-until": "^3.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
